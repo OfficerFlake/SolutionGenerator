@@ -1,0 +1,33 @@
+## --- Build Artifacts ---
+[Bb]in/
+[Oo]bj/
+# If you use the PublishProfiles shown in your tree 
+# we ignore the actual generated output but keep the profiles
+# unless they contain secrets/passwords.
+PublishScripts/
+
+## --- Visual Studio Temporary Files ---
+.vs/
+*.user
+*.userosscache
+*.sln.docattachments
+*.suo
+*.cache
+*.temp
+
+## --- Testing & Coverage ---
+TestResults/
+*.sequenced
+*.coverage
+*.coveragexml
+
+## --- NuGet Packages ---
+# Most modern projects use PackageReference, so the packages folder is legacy
+# but still good to ignore just in case.
+packages/
+*.nuget.props
+*.nuget.targets
+
+## --- OS Specific ---
+.DS_Store
+Thumbs.db

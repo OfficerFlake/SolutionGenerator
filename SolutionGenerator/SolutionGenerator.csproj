@@ -1,0 +1,51 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>Exe</OutputType>
+		<TargetFramework>net8.0-windows</TargetFramework>
+		<PublishSingleFile>true</PublishSingleFile>
+		<SelfContained>false</SelfContained>
+		<RuntimeIdentifier>win-x64</RuntimeIdentifier>
+		<PublishTrimmed>false</PublishTrimmed>
+		<IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+		<ApplicationIcon>SolutionGenerator.ico</ApplicationIcon>
+		<Title>Visual Studio Solution Generator</Title>
+		<Copyright>2025</Copyright>
+		<PackageProjectUrl>https://github.com/OfficerFlake/SolutionGenerator</PackageProjectUrl>
+		<StartupObject>Program</StartupObject>
+		<PackageId>com.officerflake.solutiongenerator</PackageId>
+		<Version>2.0.0</Version>
+		<Authors>OfficerFlake</Authors>
+		<Company>None</Company>
+		<Product>Visual Studio Solution Generator</Product>
+		<Description>Generates a Visual Studio Solution (.sln) file in the folder the exe is run from.
+
+Adds all directories and any .csproj or .sqlproj files included in them. </Description>
+		<PackageIcon>SolutionGenerator.png</PackageIcon>
+		<PackageReadmeFile>README.md</PackageReadmeFile>
+		<RepositoryUrl>https://github.com/OfficerFlake/SolutionGenerator</RepositoryUrl>
+		<RepositoryType>git</RepositoryType>
+		<PackageTags>Visual Studio; .sln; Solution; Generator;</PackageTags>
+		<PackageReleaseNotes>Formalise the generator and develop the package.
+Test and confirm that csproj and sqlproj files are loaded correctly.
+.sqlproj files are assumed to be the new SDK format and reference the SSDT model.</PackageReleaseNotes>
+		<PackageOutputPath>./</PackageOutputPath>
+		<IncludeSymbols>False</IncludeSymbols>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<Content Include="SolutionGenerator.ico" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <None Update="README.md">
+	    <Pack>True</Pack>
+	    <PackagePath>\</PackagePath>
+	  </None>
+	  <None Update="SolutionGenerator.png">
+	    <Pack>True</Pack>
+	    <PackagePath>\</PackagePath>
+	  </None>
+	</ItemGroup>
+
+</Project>
